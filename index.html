@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usman Ghani Tech | Digital Marketing &amp; AI Automation Specialist</title>
+<meta name="description" content="Usman Ghani Tech: independent digital marketing and AI automation specialist in Rawalpindi, Pakistan. Meta Ads, n8n automation, WordPress, Shopify, SEO and more for small businesses worldwide.">
+<meta name="theme-color" content="#0A192F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Usman Ghani Tech | Digital Marketing &amp; AI Automation Specialist">
+<meta property="og:description" content="Practical, affordable, no-code and low-code marketing and automation systems for small businesses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A192F'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='%23FFD700'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A192F;
+  --navy-2:#0E2240;
+  --card:#10284A;
+  --line:#23467A;
+  --blue:#007BFF;
+  --blue-text:#0062CC;
+  --yellow:#FFD700;
+  --white:#FFFFFF;
+  --muted:#B8C6DA;
+  --quiet:#8FA3BF;
+  --paper:#F4F7FB;
+  --paper-line:#DCE5F0;
+  --ink-muted:#4A5B73;
+  --display:'Space Grotesk','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--navy);color:var(--white);font-family:var(--body);font-size:16px;line-height:1.5;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.15;text-wrap:balance}
+p,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+img,svg{max-width:100%}
+
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+section[id]{scroll-margin-top:8px}
+
+/* Header */
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding-top:16px;padding-bottom:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-family:var(--display);font-weight:700;font-size:20px}
+.mark{width:12px;height:12px;border-radius:3px;background:var(--yellow);flex:none}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:15px;color:#D5DEEB}
+.nav a.nav-cta{background:var(--yellow);color:var(--navy);font-weight:600;border-radius:8px;padding:0 18px;margin-left:4px}
+
+/* Buttons */
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:8px;font-weight:600;font-size:16px;text-align:center}
+.btn-primary{background:var(--yellow);color:var(--navy)}
+.btn-ghost{border:1.5px solid #5B7BA8;color:var(--white)}
+
+/* Type bits */
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.lead{font-size:18px;line-height:1.6;color:var(--muted)}
+.section-title{font-size:clamp(28px,4vw,40px);font-weight:700}
+.section-head{display:flex;flex-direction:column;gap:12px;max-width:640px}
+.section-head p{font-size:17px;line-height:1.6}
+
+/* Hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:48px;padding-bottom:88px}
+.hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(34px,6vw,60px);font-weight:700;line-height:1.08}
+.hero .lead{max-width:560px}
+.hero .actions{padding-top:8px}
+.flow{flex:1 1 320px;min-width:0;max-width:440px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.flow-label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8FB4E8;padding-bottom:20px}
+.node{display:flex;align-items:center;gap:12px;background:var(--navy);border:1px solid #2C568F;border-radius:10px;padding:14px 16px;font-size:15px;font-weight:500}
+.node i{width:10px;height:10px;border-radius:50%;background:var(--blue);flex:none}
+.node-last{border-color:var(--yellow)}
+.node-last i{background:var(--yellow)}
+.link-line{width:2px;height:22px;background:var(--blue);margin-left:20px}
+
+/* About */
+.band{background:var(--navy-2)}
+.about{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding-top:72px;padding-bottom:72px}
+.about-copy{display:flex;flex-direction:column;gap:16px}
+.about-copy .who{font-size:19px;line-height:1.5;font-weight:500}
+.about-copy p.lead{font-size:17px}
+.facts{display:grid;gap:0;border-top:1px solid var(--line)}
+.fact{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fact dt{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow)}
+.fact dd{font-size:16px;line-height:1.5}
+
+/* Services */
+.paper{background:var(--paper);color:var(--navy)}
+.paper .lead{color:var(--ink-muted)}
+.block{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:40px}
+.grid{display:grid;gap:20px}
+.grid-services{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.grid-work{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.service{background:var(--white);border:1px solid var(--paper-line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.service .tag{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-text)}
+.service h3{font-size:19px;font-weight:700;line-height:1.25}
+.service p.desc{font-size:15px;line-height:1.6;color:var(--ink-muted)}
+
+/* Work */
+.work-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.badge{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.03em;line-height:1.35;padding:6px 10px;border-radius:8px;border:1px solid}
+.badge-own{color:var(--yellow);border-color:var(--yellow);background:rgba(255,215,0,.1)}
+.badge-client{color:#8FC1FF;border-color:#3D7FD6;background:rgba(0,123,255,.15)}
+.badge-demo{color:#E4ECF7;border-color:#5B7BA8;background:rgba(255,255,255,.06)}
+.work-card h3{font-size:21px;font-weight:700;line-height:1.25}
+.work-card .desc{font-size:15px;line-height:1.6;color:var(--muted)}
+.outcome{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:4px}
+.outcome-label{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet)}
+.outcome-text{font-size:15px;line-height:1.6;font-weight:600}
+
+/* Tools and markets */
+.duo{display:flex;flex-wrap:wrap;gap:40px 48px;padding-top:72px;padding-bottom:72px}
+.duo > div{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.duo h2{font-size:26px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid #2C568F;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+.duo p{font-size:16px;line-height:1.7;color:var(--muted)}
+
+/* Contact */
+.contact{padding-top:96px;padding-bottom:96px;display:flex;flex-direction:column;gap:32px}
+.contact h2{font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1.12}
+.details{display:flex;flex-direction:column;gap:10px;font-size:16px}
+.details span{color:var(--quiet);display:inline-block;min-width:88px}
+.details strong{font-weight:500;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:8px;border-top:1px solid var(--line)}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+.links a.accent{color:var(--yellow)}
+
+/* Footer */
+footer{border-top:1px solid #1B3560}
+footer .wrap{padding-top:28px;padding-bottom:28px;font-size:14px;color:var(--quiet)}
+
+@media (min-width:900px){
+  .about{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px}
+}
+@media (max-width:520px){
+  .wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .actions .btn{width:100%}
+  .hero{gap:40px;padding-top:32px;padding-bottom:64px}
+  .block{padding-top:64px;padding-bottom:64px}
+  .about,.duo{padding-top:56px;padding-bottom:56px}
+  .contact{padding-top:72px;padding-bottom:72px}
+  .flow{padding:22px}
+  .work-card{padding:22px}
+  .details span{display:block}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Usman Ghani Tech</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a class="nav-cta" href="#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Digital marketing and AI automation</p>
+      <h1 id="hero-title">Marketing and automation that help small businesses grow.</h1>
+      <p class="lead">Independent digital marketing and AI automation specialist. I build practical, affordable, no-code and low-code systems for small businesses in the USA, UK, Pakistan, Canada, Australia, Europe and worldwide.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:usmanghanitechofficial@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://wa.me/923111005025">Message on WhatsApp</a>
+      </div>
+    </div>
+    <div class="flow" aria-hidden="true">
+      <p class="flow-label">Example n8n workflow</p>
+      <div class="node"><i></i><span>New enquiry arrives</span></div>
+      <div class="link-line"></div>
+      <div class="node"><i></i><span>AI drafts a reply</span></div>
+      <div class="link-line"></div>
+      <div class="node node-last"><i></i><span>You review and send</span></div>
+    </div>
+  </section>
+
+  <div class="band">
+    <section id="about" class="wrap about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title" class="section-title">About me</h2>
+        <p class="who">Usman Ghani, founder of Usman Ghani Tech since August 2023, based in Rawalpindi, Pakistan.</p>
+        <p class="lead">Independent Digital Marketing &amp; AI Automation Specialist helping small businesses across the USA, UK, Pakistan, Canada, Australia, Europe, and worldwide with practical, affordable, no-code/low-code systems.</p>
+      </div>
+      <dl class="facts">
+        <div class="fact">
+          <dt>Now</dt>
+          <dd>Founder, Usman Ghani Tech (Aug 2023 – Present)</dd>
+        </div>
+        <div class="fact">
+          <dt>Education</dt>
+          <dd>B.Com (Banking), Allama Iqbal Open University (AIOU)</dd>
+        </div>
+        <div class="fact">
+          <dt>Training</dt>
+          <dd>12-month Diploma in Computer Applications &amp; IT, and 600-hour Computer Hardware &amp; Network Professional certificate, Vocational Training Institute (VTI), Lahore</dd>
+        </div>
+        <div class="fact">
+          <dt>Earlier experience</dt>
+          <dd>Computer Operator, Radio Jeevay Pakistan FM Network / Asian Broadcasting (2015 – Dec 2016)</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
+
+  <div class="paper">
+    <section id="services" class="wrap block" aria-labelledby="services-title">
+      <div class="section-head">
+        <h2 id="services-title" class="section-title">What I can do for your business</h2>
+        <p class="lead">Eight services, one person to talk to. Pick one, or combine them.</p>
+      </div>
+      <div class="grid grid-services">
+        <article class="service">
+          <p class="tag">Marketing</p>
+          <h3>Digital marketing and social media management</h3>
+          <p class="desc">Content planning, posting and account management for Facebook, Instagram, TikTok, LinkedIn, Pinterest and X.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Paid ads</p>
+          <h3>Facebook and Instagram Ads</h3>
+          <p class="desc">Campaign setup, audience targeting, creative testing and clear reporting in Meta Ads Manager.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Automation</p>
+          <h3>AI automation with n8n</h3>
+          <p class="desc">No-code workflows that take over repetitive work such as lead capture, follow-ups and daily reports.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Websites</p>
+          <h3>WordPress and WooCommerce</h3>
+          <p class="desc">Business websites and online stores that are built, customized and kept up to date.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Online stores</p>
+          <h3>Shopify design and optimization</h3>
+          <p class="desc">Store setup, theme customization and layout fixes that make it easier for visitors to buy.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Search</p>
+          <h3>SEO and SEO content writing</h3>
+          <p class="desc">Search-friendly articles and page copy that is written for people first and search engines second.</p>
+        </article>
+        <article class="service">
+          <p class="tag">Support</p>
+          <h3>Virtual assistant services</h3>
+          <p class="desc">Inbox, data entry, research and admin tasks handled, so you can spend your time on the business.</p>
+        </article>
+        <article class="service">
+          <p class="tag">E-commerce</p>
+          <h3>E-commerce marketing</h3>
+          <p class="desc">Product promotion, ads and content that bring shoppers to your online store.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <section id="work" class="wrap block" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title" class="section-title">Selected work</h2>
+      <p class="lead">Three projects, each labeled as own work, client work or a demo.</p>
+    </div>
+    <div class="grid grid-work">
+      <article class="work-card">
+        <p class="badge badge-own">Own Brand — Digital Products &amp; Meta Ads</p>
+        <h3>UG Digital Store (Gumroad)</h3>
+        <p class="desc">Built and launched three digital products on Gumroad — &ldquo;50 High-Converting AI Prompts for Meta Ads &amp; E-Commerce,&rdquo; &ldquo;WhatsApp AI Sales &amp; FAQ Agent,&rdquo; and &ldquo;Complete AI Growth Vault.&rdquo;</p>
+        <div class="outcome">
+          <p class="outcome-label">Verified outcome</p>
+          <p class="outcome-text">Achieved first customer sale from a Meta Ads campaign.</p>
+        </div>
+      </article>
+      <article class="work-card">
+        <p class="badge badge-client">Client Project — Web Development</p>
+        <h3>Sports Booking Website</h3>
+        <p class="desc">Built a custom sports booking website for a client.</p>
+      </article>
+      <article class="work-card">
+        <p class="badge badge-demo">Automation Demo — Python &amp; FFmpeg</p>
+        <h3>Batch Reels Video Automation Pipeline</h3>
+        <p class="desc">Built a local batch automation script using Python and FFmpeg to process social media video assets without manual editing.</p>
+        <div class="outcome">
+          <p class="outcome-label">Verified outcome</p>
+          <p class="outcome-text">Converted 200 images into 200 separate, individual Reels videos automatically.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="band">
+    <section class="wrap duo" aria-label="Tools and markets">
+      <div>
+        <h2>Tools I work with</h2>
+        <ul class="chips">
+          <li>n8n</li>
+          <li>Canva</li>
+          <li>Metricool</li>
+          <li>WordPress</li>
+          <li>Shopify</li>
+          <li>Google Sheets</li>
+          <li>Python</li>
+          <li>ChatGPT</li>
+          <li>Gemini</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Where I work</h2>
+        <p>Small businesses in the USA, UK, Pakistan, Canada, Australia, Europe and worldwide.</p>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact" class="wrap contact" aria-labelledby="contact-title">
+    <div class="section-head">
+      <h2 id="contact-title">Tell me about your project</h2>
+      <p class="lead">Send a short message with what you sell and what you want to fix. I will reply with ideas and next steps.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:usmanghanitechofficial@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="https://wa.me/923111005025">WhatsApp</a>
+    </div>
+    <div class="details">
+      <p><span>Email</span> <strong>usmanghanitechofficial@gmail.com</strong></p>
+      <p><span>WhatsApp</span> <strong>+92 311 1005025</strong></p>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/usmanghanitech/">LinkedIn</a>
+      <a href="https://www.instagram.com/usmanghani_tech/">Instagram</a>
+      <a href="https://www.pinterest.com/usmanghani_ai/">Pinterest</a>
+      <a class="accent" href="https://usmanghanitech.gumroad.com">Digital products on Gumroad</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Usman Ghani Tech. Independent digital marketing and AI automation specialist.</div>
+</footer>
+
+</body>
+</html>
