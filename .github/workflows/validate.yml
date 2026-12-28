@@ -1,0 +1,38 @@
+name: Validate portfolio
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check HTML metadata and internal anchors
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          import json
+          from pathlib import Path
+          class Check(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.ids=set(); self.links=[]; self.tags=[]; self.meta=set()
+              def handle_starttag(self, tag, attrs):
+                  a=dict(attrs); self.tags.append(tag)
+                  if 'id' in a:
+                      assert a['id'] not in self.ids, 'Duplicate ID: '+a['id']
+                      self.ids.add(a['id'])
+                  if tag=='a' and a.get('href','').startswith('#'):
+                      self.links.append(a['href'][1:])
+                  if tag=='meta': self.meta.add(a.get('name'))
+          import re
+          source=Path('index.html').read_text()
+          p=Check(); p.feed(source); p.close()
+          assert p.tags.count('h1')==1
+          assert {'description','viewport'} <= p.meta
+          assert not set(p.links)-p.ids, 'Broken internal anchors'
+          for data in re.findall(r'<script type="application/ld\+json">(.*?)</script>',source,re.S): json.loads(data)
+          print('Basic static checks passed')
+          PY
