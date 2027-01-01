@@ -1,0 +1,4 @@
+business_name,business_fit,website,public_contact,recent_activity,ads_or_growth_signal,service_need
+Example Cafe,yes,https://example.com,yes,yes,no,yes
+Example Store,yes,https://shop.example.com,no,yes,yes,yes
+Example Studio,no,,no,no,no,no
